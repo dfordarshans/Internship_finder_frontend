@@ -3,11 +3,44 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import {createBrowserRouter,RouterProvider} from "react-router-dom";
+import Home from './pages/home';
+import Student from './pages/student';
+import Company from './pages/company';
+import Admin from './pages/admin';
+
+
+
+const a = createBrowserRouter([
+  {
+    path:"/",
+    element : <App/>,
+    children : [
+      {
+        path : "home",
+        element: <Home/>,
+      },
+      {
+        path : "student",
+        element : <Student/>, 
+      },
+      {
+        path : "company",
+        element : <Company/>,
+      },
+      {
+        path: "admin",
+        element : <Admin/>,
+      },
+      
+    ],
+ },
+]);
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <RouterProvider router={a}/>
   </React.StrictMode>
 );
 
