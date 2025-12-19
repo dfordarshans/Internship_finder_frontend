@@ -14,10 +14,15 @@ function App() {
             <NavLink to="student">Student</NavLink>
             <NavLink to="company">Company</NavLink>
             <NavLink to="admin">Admin</NavLink>
+            <NavLink to="about">About Us</NavLink>
           </div>
           <div className="nav-buttons">
-            <button className="btn-login" onClick={() => console.log('Login clicked')}>Login</button>
-            <button className="btn-signup" onClick={() => console.log('Sign Up clicked')}>Sign Up</button>
+            <NavLink to="login">
+              <button className="btn-login">Login</button>
+            </NavLink>
+            <NavLink to="signup">
+              <button className="btn-signup">Sign Up</button>
+            </NavLink>
           </div>
         </div>
       </nav>
